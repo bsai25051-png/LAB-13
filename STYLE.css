@@ -1,0 +1,58 @@
+/* Black and Yellow Theme */
+body {
+    background-color: black;
+    color: yellow;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #111;
+    padding: 10px;
+    border-bottom: 2px solid yellow;
+}
+
+h1, h2, h3 {
+    color: yellow;
+}
+
+/* Buttons */
+button {
+    background-color: yellow;
+    color: black;
+    border: none;
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+/* Sections */
+section, .product-box, .contact-box {
+    border: 1px solid yellow;
+    margin: 15px;
+    padding: 15px;
+}
+
+.about {
+    background-color: #222;
+    padding: 30px;
+}
+
+footer {
+    background-color: #111;
+    color: yellow;
+    padding: 10px;
+    border-top: 2px solid yellow;
+}
+
+img {
+    border: 1px solid yellow;
+    margin: 5px;
+}
